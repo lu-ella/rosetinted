@@ -18,6 +18,7 @@ body {
 nav {
     list-style: none;
     gap: 20px;
+    display:flex;
 
 
 }
@@ -34,10 +35,24 @@ nav a {
 }
 
 .hero {
-    text-align: center;
     padding: 60px 0;
+    display:flex;
+    justify-content: space-between;
 }
 
 .stats {
     display: flex;
+}
+
+.hero-image {
+    width: 50%;
+    height: 400px;
+    border: 3px dashed #4a3b47;
+}
+
+.button {
+    text-decoration: none;
+    color:#4a3b47;
+    border: 4px #4a3b47;
+    padding: 10px 20px;
 }
