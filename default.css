@@ -66,3 +66,36 @@ nav a {
     border: 3px solid #4a3b47;
     border-radius: 30px;
 }
+
+.create-intro {
+    text-align: center;
+}
+
+.create-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.loading {
+    width: 25%;
+    border: 3px solid #4a3b47;
+    padding: 20px;
+}
+
+.art-card {
+    width: 40%;
+    border: 3px solid #4a3b47
+}
+
+.bar {
+    border: 3px solid #4a3b47;
+    height: 20px;
+}
+
+.bar-fill {
+    width: 60%;
+    height: 20px;
+    background-color:#a8c5f0;
+}
