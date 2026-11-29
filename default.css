@@ -42,6 +42,7 @@ nav a {
 
 .stats {
     display: flex;
+    gap: 20px;
 }
 
 .hero-image {
@@ -53,6 +54,6 @@ nav a {
 .button {
     text-decoration: none;
     color:#4a3b47;
-    border: 4px #4a3b47;
+    border: 4px solid #4a3b47;
     padding: 10px 20px;
 }
