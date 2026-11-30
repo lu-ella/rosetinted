@@ -98,7 +98,7 @@ nav a {
 }
 
 .bar-fill {
-    width: 60%;
+    width: 0%;
     height: 20px;
     background-color:#a8c5f0;
 }
@@ -172,4 +172,54 @@ font-family: 'Pixelify Sans', sans-serif;
 
 .mint {
     background-color: #c8ebd8;
+}
+
+.generated-art {
+    background:
+    radial-gradient(circle at 30% 40%, #f7a8c8, transparent 50%),         radial-gradient(circle at 70% 30%, #a8c5f0, transparent 50%),        radial-gradient(circle at 50% 75%, #c8ebd8, transparent 50%), #fff3a8;
+    opacity: 0;
+    height: 100%;
+}
+
+@keyframes fill {
+    from { width: 0%;}
+    to {width: 100%;}
+}
+
+@keyframes appear {
+    from{ opacity: 0;}
+    to { opacity: 1;}
+}
+
+#result:target .bar-fill {
+    animation: fill 5s steps(10) forwards
+}
+
+#result:target .generated-art {
+    animation: appear 5s forwards;
+    animation: appear 5s steps(10) fowards;
+}
+
+.loading-text, .done-text {
+    margin: 0 0 10px 0;
+}
+
+.done-text {
+    font-size: 0;
+}
+
+@keyframes hide {
+    to { font-size: 0; }
+}
+
+@keyframes show {
+    to { font-size: 16px; }
+}
+
+#result:target .loading-text {
+    animation: hide 0s 5s forwards;
+}
+
+#result:target .done-text {
+    animation: show 0s 5s forwards;
 }

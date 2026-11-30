@@ -30,18 +30,19 @@
         <div class="create-intro">
             <h2>Ready to create something great?</h2>
              <p>There is no prompt needed. We use analytics to create what is trending.</p>
-             <a href="create.html" class="button">CREATE</a>
+             <a href="#result" class="button create-btn">✦ CREATE</a>
         </div>
 
 
-        <div class="create-row">
+        <div class="create-row" id="result">
             <div class="loading">
                 <div class="titlebar">
                 <p>loading.exe</p>
                 <p>_ □ ×</p>
                 </div>
                 <div class="window-body">
-                    <p>Loading...</p>
+                    <p class="loading-text">Loading...</p>
+                    <p class="done-text">Complete!</p>
                     <div class="bar">
                         <div class="bar-fill"></div>
                     </div>
@@ -55,9 +56,11 @@
                     <p>_ □ ×</p>
                 </div>
                 <div class="window-body">
-                    <div class="art-image"></div>
+                    <div class="art-image">
+                        <div class="generated-art"></div>
+                    </div>
                     <p>Pastel perfect</p>
-                    <a href="create.html" class="button create-btn">Post</a>
+                    <a href="create.html" class="button">Post</a>
                 </div>
             </div>
 
