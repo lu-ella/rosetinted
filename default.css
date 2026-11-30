@@ -125,3 +125,10 @@ nav a {
     border-radius: 50%;
     margin: 0 auto;
 }
+
+
+.note {
+    width:60%;
+    margin: 0 auto;
+    margin-bottom:30px;
+}
