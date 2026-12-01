@@ -179,7 +179,15 @@ font-family: 'Pixelify Sans', sans-serif;
 
 .blob-art {
     background:
-    radial-gradient(circle at 30% 40%, #f7a8c8, transparent 50%),         radial-gradient(circle at 70% 30%, #a8c5f0, transparent 50%),        radial-gradient(circle at 50% 75%, #c8ebd8, transparent 50%), #fff3a8;
+        radial-gradient(circle at 30% 40%, #f7a8c8, transparent 50%),
+        radial-gradient(circle at 70% 30%, #a8c5f0, transparent 50%),
+        radial-gradient(circle at 50% 75%, #c8ebd8, transparent 50%),
+        #fff3a8;
+    background:
+        radial-gradient(circle at random(10%, 90%) random(10%, 90%), hsl(random(0, 360) 80% 85%), transparent 50%),
+        radial-gradient(circle at random(10%, 90%) random(10%, 90%), hsl(random(0, 360) 80% 85%), transparent 50%),
+        radial-gradient(circle at random(10%, 90%) random(10%, 90%), hsl(random(0, 360) 80% 85%), transparent 50%),
+        hsl(random(0, 360) 80% 92%);
     height: 100%;
 }
 
