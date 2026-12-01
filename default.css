@@ -11,7 +11,10 @@ header {
 
 
 body {
-    background-color: #ffe4ec;
+    background-color: #ffffff;
+    background-image:
+    linear-gradient(#f3dde6 1px, transparent 1px), linear-gradient(90deg, #f3dde6 1px, transparent 1px);
+    background-size: 24px 24px;
     font-family: 'Fredoka', sans-serif;
     color: #4a3b47;
     padding: 40px;
@@ -174,11 +177,14 @@ font-family: 'Pixelify Sans', sans-serif;
     background-color: #c8ebd8;
 }
 
-.generated-art {
+.blob-art {
     background:
     radial-gradient(circle at 30% 40%, #f7a8c8, transparent 50%),         radial-gradient(circle at 70% 30%, #a8c5f0, transparent 50%),        radial-gradient(circle at 50% 75%, #c8ebd8, transparent 50%), #fff3a8;
-    opacity: 0;
     height: 100%;
+}
+
+.generated-art {
+    opacity: 0;
 }
 
 @keyframes fill {
@@ -197,7 +203,6 @@ font-family: 'Pixelify Sans', sans-serif;
 
 #result:target .generated-art {
     animation: appear 5s forwards;
-    animation: appear 5s steps(10) fowards;
 }
 
 .loading-text, .done-text {
@@ -222,4 +227,13 @@ font-family: 'Pixelify Sans', sans-serif;
 
 #result:target .done-text {
     animation: show 0s 5s forwards;
+}
+
+
+#new-post {
+    display:none;
+}
+
+#new-post:target {
+    display: block;
 }
