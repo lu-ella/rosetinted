@@ -118,7 +118,7 @@ nav a {
 
 .note {
     border: 3px solid #4a3b47;
-    padding: 15px;
+    box-shadow: 4px 4px 0 #4a3b47;
 }
 
 .avatar {
@@ -130,11 +130,9 @@ nav a {
 }
 
 
-.note {
+.note-list {
     width:60%;
     margin: 0 auto;
-    margin-bottom:30px;
-    box-shadow: 4px 4px 0 #4a3b47;
 }
 
 .stat-box {
