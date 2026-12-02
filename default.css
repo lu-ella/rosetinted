@@ -119,6 +119,8 @@ nav a {
 .note {
     border: 3px solid #4a3b47;
     box-shadow: 4px 4px 0 #4a3b47;
+    padding: 15px;
+    margin-bottom: 30px;
 }
 
 .avatar {
@@ -242,4 +244,13 @@ font-family: 'Pixelify Sans', sans-serif;
 
 #new-post:target {
     display: block;
+}
+
+.fixed-art {
+    background:
+        radial-gradient(circle at 30% 40%, #f7a8c8, transparent 50%),
+        radial-gradient(circle at 70% 30%, #a8c5f0, transparent 50%),
+        radial-gradient(circle at 50% 75%, #c8ebd8, transparent 50%),
+        #fff3a8;
+    height: 100%;
 }
