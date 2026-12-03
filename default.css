@@ -10,7 +10,7 @@ header {
     background-color: #ffffff;
     border-radius: 40px;
     box-shadow: 6px 6px 0 #4a3b47;
-    animation: bob 1.5s ease-in-out infinite alternate;
+    animation: bob 0.6s ease-in-out infinite alternate;
 }
 
 header h1 {
@@ -277,6 +277,14 @@ font-family: 'Pixelify Sans', sans-serif;
 .hero-text h2 {
     font-size: 64px;
     line-height: 1.1;
+    text-shadow: 4px 4px 0 #4a3b47;
+    animation: rainbow 4s linear infinite;
+}
+    @keyframes rainbow {
+        0% { color: #e85d9e;}
+        33% { color: #7b6cf6;}
+        66% { color: #3fb98a;}
+        100% { color: #e85d9e;}
 }
 
 
@@ -285,7 +293,7 @@ font-family: 'Pixelify Sans', sans-serif;
     to { transform: translateY(-6px);}
 }
 
-.ticket {
+.ticker {
     overflow: hidden;
     white-space: nowrap;
     background-color: #f7c6d9;
@@ -294,7 +302,7 @@ font-family: 'Pixelify Sans', sans-serif;
     font-family: 'Pixelify Sans', sans-serif;
 }
 
-.ticket-text {
+.ticker-text {
     display: inline-block;
     margin: 10px 0;
     padding-left: 100%;
