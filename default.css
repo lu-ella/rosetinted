@@ -40,7 +40,7 @@ nav {
 nav a {
     text-decoration: none;
     color: #4a3b47;
-    transition: color 02.s;
+    transition: color 0.2s;
 }
 
 nav a:hover {
@@ -146,10 +146,21 @@ nav a.active {
 }
 
 .note {
+    background-color: #ffffff;
     border: 3px solid #4a3b47;
     box-shadow: 4px 4px 0 #4a3b47;
     padding: 15px;
     margin-bottom: 30px;
+}
+
+.note a {
+    color: #e85d9e;
+    font-family: 'Pixelify Sans', sans-serif;
+    text-decoration: none;
+}
+
+.note a:hover {
+    text-decoration: underline;
 }
 
 .avatar {
@@ -184,6 +195,7 @@ font-family: 'Pixelify Sans', sans-serif;
 
 .window-body {
     padding: 20px;
+    background-color: #ffffff;
 }
 
 .pink {
@@ -197,6 +209,12 @@ font-family: 'Pixelify Sans', sans-serif;
     font-size: 28px;
     display: inline-block;
     margin-top: 20px;
+    animation: pulse 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+    from { transform: scale(1);}
+    to { transform: scale(1.08);}
 }
 
 .yellow {
@@ -376,7 +394,6 @@ font-family: 'Pixelify Sans', sans-serif;
 }
 
 .popup {
-    background-color: #ffffff;
     opacity: 0;
     animation: pop-in 0.5s forwards;
 }
@@ -389,3 +406,16 @@ font-family: 'Pixelify Sans', sans-serif;
     from {opacity: 0; transform: translateX(100px);}
     to {opacity: 1; transform: translateX(0);}
 }
+
+
+.update .note {
+    opacity: 0;
+}
+
+#result:target .update .note {
+    animation: pop-in 0.5s forwards;
+}
+
+#result:target  .update .n1 {animation-delay: 5s;}
+#result:target .update .n2 {animation-delay: 5.5s;}
+#result:target .update .n3 {animation-delay: 6s;}
