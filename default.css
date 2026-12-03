@@ -346,8 +346,9 @@ font-family: 'Pixelify Sans', sans-serif;
 
 .section-head h3 {
     font-size: 40px;
+    color: #f7a8c8;
     font-family: 'Pixelify Sans', sans-serif;
-    text-shadow: 3px 3px 0 #f7a8c8;
+    text-shadow: 3px 3px 0 #4a3b47;
 }
 
 .see-all {
@@ -371,13 +372,13 @@ font-family: 'Pixelify Sans', sans-serif;
     position: fixed;
     bottom: 20px;
     right: 20px;
-    width: 20px;
+    width: 300px;
 }
 
 .popup {
     background-color: #ffffff;
     opacity: 0;
-    animation: pop-in 0.5s fowards;
+    animation: pop-in 0.5s forwards;
 }
 
 .t1 {animation-delay: 1s; }
