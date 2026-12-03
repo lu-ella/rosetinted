@@ -366,3 +366,25 @@ font-family: 'Pixelify Sans', sans-serif;
 .see-all:hover {
     text-decoration: underline;
 }
+
+.popups {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 20px;
+}
+
+.popup {
+    background-color: #ffffff;
+    opacity: 0;
+    animation: pop-in 0.5s fowards;
+}
+
+.t1 {animation-delay: 1s; }
+.t2 {animation-delay: 3s; }
+.t3 {animation-delay: 5s; }
+
+@keyframes pop-in {
+    from {opacity: 0; transform: translateX(100px);}
+    to {opacity: 1; transform: translateX(0);}
+}
