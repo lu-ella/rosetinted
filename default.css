@@ -419,3 +419,27 @@ font-family: 'Pixelify Sans', sans-serif;
 #result:target  .update .n1 {animation-delay: 5s;}
 #result:target .update .n2 {animation-delay: 5.5s;}
 #result:target .update .n3 {animation-delay: 6s;}
+
+
+.flicker {
+    animation: flicker 4s infinite;
+}
+
+@keyframes flicker {
+    0%, 90%, 100% {opacity: 1;}
+    92% {opacity: 0.2;}
+    94% { opacity: 1;}
+    96% { opacity: 0.4;}
+}
+
+
+.followers {
+    display: inline-block;
+    animation: throb 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes throb {
+    from { transform: scale(1);}
+    to { transform: scale(1.2);}
+}
+
