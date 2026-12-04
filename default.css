@@ -543,9 +543,14 @@ font-family: 'Pixelify Sans', sans-serif;
 .big-stat.yellow {animation-delay: 1s;}
 
 .bob-a {
-    animation: bob 0.9s ease-in-out infinite alternate;
+    animation: bigbob 0.9s ease-in-out infinite alternate;
 }
 
 .bob-b {
-    animation: bob 1.3s ease-in-out infinite alternate;
+    animation: bigbob 1.3s ease-in-out infinite alternate;
+}
+
+@keyframes bigbob {
+    from {transform: translateY(0);}
+    to {transform: translateY(-10px);}
 }
