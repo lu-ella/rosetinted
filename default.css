@@ -491,3 +491,36 @@ font-family: 'Pixelify Sans', sans-serif;
     from {opacity: 0.2; transform: scale(0.6) rotate(0deg);}
     to {opacity: 1; transform: scale(1.2) rotate(45deg);}
 }
+
+.badge {
+    display: inline-block;
+    background-color: #f7c6d9;
+    border: 2px solid #4a3b47;
+    border-radius: 20px;
+    padding: 3px 12px;
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 14px;
+    margin: 0;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0 40px 0;
+}
+.filter {
+    text-decoration: none;
+    color: #4a3b47;
+    border: 3px solid #4a3b47;
+    border-radius: 30px;
+    padding: 6px 18px;
+    box-shadow: 3px 3px 0 #4a3b47;
+    font-family: 'Pixelify Sans', sans-serif;
+    background-color: #ffffff;
+}
+
+.filter:hover,
+.active-filter {
+    background-color: #c8ebd8;
+}
