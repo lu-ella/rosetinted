@@ -75,7 +75,7 @@ nav a.active {
     width: 50%;
     border: 3px solid #4a3b47;
     box-shadow:8px 8px #4a3b47;
-    animation: float 5s ease-in-out infinite alternate;
+    animation: float 3s ease-in-out infinite alternate;
 }
 
 @keyframes float {
@@ -541,3 +541,11 @@ font-family: 'Pixelify Sans', sans-serif;
 
 .big-stat.mint { animation-delay: 0.5s;}
 .big-stat.yellow {animation-delay: 1s;}
+
+.bob-a {
+    animation: bob 0.9s ease-in-out infinite alternate;
+}
+
+.bob-b {
+    animation: bob 1.3s ease-in-out infinite alternate;
+}
