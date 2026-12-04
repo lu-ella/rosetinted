@@ -180,6 +180,12 @@ nav a.active {
     border-radius: 50%;
     margin: 0 auto;
     margin-top: 40px;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {box-shadow: 0 0 0 0 #f7a8c8;}
+    to {box-shadow: 0 0 30px 10px #f7a8c8;}
 }
 
 
@@ -524,3 +530,14 @@ font-family: 'Pixelify Sans', sans-serif;
 .active-filter {
     background-color: #c8ebd8;
 }
+
+.big-stat {
+    display: inline-block;
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 20px;
+    box-shadow: 4px 4px 0 #4a3b47;
+    animation: throb 1.5s ease-in-out infinite alternate;
+}
+
+.big-stat.mint { animation-delay: 0.5s;}
+.big-stat.yellow {animation-delay: 1s;}
