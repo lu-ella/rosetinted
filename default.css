@@ -207,7 +207,7 @@ nav a.active {
     transform: translateY(-8px) rotate(-2deg);
 }
 
-.state-box h2 {
+.stat-box h2 {
     font-family: 'Pixelify Sans', sans-serif;
     font-size: 48px;
     color: #e85d9e;
