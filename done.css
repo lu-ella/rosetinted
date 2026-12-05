@@ -1,0 +1,23 @@
+body {
+    background-color: #ffffff;
+    font-family: 'Courier New', monospace;
+    color: #222222;
+    padding: 80px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: normal;
+}
+
+p {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+@keyframes fade {
+    0% {opacity: 0;}
+    20% {opacity: 1;}
+    80% {opacity: 1;}
+    100% {opacity: 0;}
+}
