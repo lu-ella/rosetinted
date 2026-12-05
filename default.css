@@ -195,9 +195,24 @@ nav a.active {
 }
 
 .stat-box {
+    background-color: #ffffff;
     border: 3px solid #4a3b47;
+    box-shadow: 6px 6px 0 #4a3b47;
     padding: 20px;
     text-align: center;
+    transition: transform 0.2s;
+}
+
+.stat-box:hover {
+    transform: translateY(-8px) rotate(-2deg);
+}
+
+.state-box h2 {
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 48px;
+    color: #e85d9e;
+    text-shadow: 3px 3px 0 #4a3b47;
+    margin: 10px 0;
 }
 
 .titlebar {
@@ -606,4 +621,16 @@ font-family: 'Pixelify Sans', sans-serif;
 @keyframes big-throb {
     from {transform: scale(1);}
     to {transform: scale(1.3);}
+}
+
+
+.bars-window {
+    width: 60%;
+    margin: 60px auto;
+    border: 3px solid #4a3b47;
+    box-shadow: 6px 6px 0 #4a3b47;
+}
+
+.fill-full {
+    animation: fill 3s steps(10) forwards;
 }
