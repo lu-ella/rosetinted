@@ -641,3 +641,15 @@ font-family: 'Pixelify Sans', sans-serif;
     border-bottom: 2px dashed #d9ccf5;
     padding-bottom: 10px;
 }
+
+.post-btn {
+    visibility: hidden;
+}
+
+#result:target .post-btn {
+    animation: reveal 0s 5s forwards;
+}
+
+@keyframes reveal {
+    to {visibility: visible;}
+}
