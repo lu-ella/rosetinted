@@ -213,6 +213,7 @@ nav a.active {
     color: #e85d9e;
     text-shadow: 3px 3px 0 #4a3b47;
     margin: 10px 0;
+    animation: pulse 1s ease-in-out infinite alternate;
 }
 
 .titlebar {
@@ -633,4 +634,10 @@ font-family: 'Pixelify Sans', sans-serif;
 
 .fill-full {
     animation: fill 3s steps(10) forwards;
+}
+
+.data-log p {
+    font-family: 'Pixelify Sans', sans-serif;
+    border-bottom: 2px dashed #d9ccf5;
+    padding-bottom: 10px;
 }
