@@ -3,6 +3,7 @@ body {
     font-family: 'Courier New', monospace;
     color: #222222;
     padding: 80px;
+    animation: fade 8s forwards;
 }
 
 h1 {
@@ -21,3 +22,68 @@ p {
     80% {opacity: 1;}
     100% {opacity: 0;}
 }
+
+
+@keyframes glitch {
+    0% { transform: translate (0,0); background-color: #ffffff;}
+    20% {transform: translate(-10px, 5px) skewX(-15deg); background-color:#f7a8c8;}
+    40% { transform: translate(8px, -6px) skew X(10deg); background-color:#ffffff;}
+    100% {transform: translate(-4px,8px);background-color:#222222;}
+    80% { transform: translate(6px, -2px) skewX(-5deg); background-color: #ffffff; }
+    100% {transform: translate(0,0);background-color:#c8ebd8; color:#222222;}
+}
+
+.ghost {
+    color: #e85d9e;
+    font-size: 28px;
+    opacity: 0;
+    animation: ghost 0.15s infinite alternate;
+}
+
+.g1 {animation-delay: 4.5s;}
+.g2 {animation-delay: 5.2s;}
+.g3 {animation-delay: 5.8s;}
+
+@keyframes ghost {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+
+.crash {
+    background-color: #0078d7;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    animation: none;
+    height: 100vh;
+    margin: 0;
+}
+
+.sad {
+    font-size: 160px;
+    margin: 0 0 20px 0;
+}
+
+.crash p {
+    font-size: 32px;
+    color: #ffffff;
+}
+
+.long {
+    animation-duration: 12s;
+}
+
+.type {
+    width: fit-content;
+    clip-path: inset(0,100%, 0);
+    animation: type 1.2s seteps(25) forwards;
+}
+
+@keyframes type {
+    to {clip-path: inset(0 0 0 0);}
+}
+
+.t1 { animation-delay: 1s;}
+.t2 { animation-delay: 3s;}
+.t3 { animation-delay: 4.8s;}
+.t4 { animation-delay: 6.6s; animation-duration: 2s;}
