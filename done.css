@@ -123,11 +123,6 @@ p {
     color: #ffffff;
 }
 
-.crash p {
-    font-size: 32px;
-    color: #ffffff;
-}
-
 @media (max-width: 720px) {
     body {
         padding: 25px;
