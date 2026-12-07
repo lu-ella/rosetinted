@@ -97,6 +97,16 @@
         <p class="note mint popup t2">+32255 new followers</p>
         <p class="note popup t3">You're trending in #pastel</p>
     </div>
+
+    <script>
+        let followers = 167000;
+        const pill= document.querySelector(".followers");
+
+        setInterval (function () {
+            followers = followers + Math.floor(Math.random() * 5)+1;
+            pill.textContent = followers.toLocaleString() + " followers";
+        }, 1000);
+    </script>
 </body>
 
 </html>

@@ -127,3 +127,29 @@ p {
     font-size: 32px;
     color: #ffffff;
 }
+
+@media (max-width: 720px) {
+    body {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .crash-box {
+        padding: 15% 8%;
+    }
+
+    .sad {
+        font-size: 100px;
+    }
+
+    .crash-main {
+        font-size: 22px;
+    }
+}
