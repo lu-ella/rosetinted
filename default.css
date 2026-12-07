@@ -741,4 +741,17 @@ main {
         font-size: 15px;
         white-space: no wrap;
     }
+
+
+    .popups {
+        width: 60%;
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .popups .note {
+        font-size: 13px;
+        padding: 8px;
+        margin-bottom: 8px;
+    }
 }
